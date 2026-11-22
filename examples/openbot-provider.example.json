@@ -1,0 +1,15 @@
+{
+  "id": "freellmapi-auto",
+  "name": "FreeLLMAPI Auto",
+  "baseUrl": "http://127.0.0.1:31415/v1",
+  "note": "Example only. In OpenBot this is added through Settings > Providers > Custom provider. The real config stores an encrypted secret; never commit it.",
+  "models": [
+    { "id": "auto", "name": "Auto - active chain", "contextWindow": 800000 },
+    { "id": "auto:smart", "name": "Auto - smart", "contextWindow": 800000 },
+    { "id": "auto:balanced", "name": "Auto - balanced", "contextWindow": 800000 },
+    { "id": "auto:reliable", "name": "Auto - reliable", "contextWindow": 800000 },
+    { "id": "auto:fast", "name": "Auto - fast", "contextWindow": 800000 },
+    { "id": "auto:cheap", "name": "Auto - cheap", "contextWindow": 800000 },
+    { "id": "fusion", "name": "Fusion - multi-model synthesis", "contextWindow": 800000 }
+  ]
+}

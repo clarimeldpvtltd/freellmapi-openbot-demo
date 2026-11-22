@@ -1,0 +1,9 @@
+# Never commit credentials or copied app config
+.env
+*.key
+*.token
+*secret*
+openbot-custom-providers-v1.json
+*account*.txt
+*recovery*.txt
+*.log
